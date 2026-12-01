@@ -25,25 +25,11 @@ test/            AllTests.java (17 simple tests, no library needed)
 ```
 
 ## How to run
-You need Java 11 or newer (JDK).
+You need Java 11 or newer (JDK). From the Code folder:
 
-Linux / Mac:
-```
-./run.sh
-```
-Windows:
-```
-run.bat
-```
-Or by hand:
-```
-javac -d out $(find src -name "*.java")
+javac -d out src\app\*.java src\model\*.java src\view\*.java src\controller\*.java
 java -cp out app.Main
-```
-Or use the ready jar: `java -jar Inventory.jar`
 
 ## How to run the tests
-```
-./run_tests.sh        (Windows: run_tests.bat)
-```
-Every test print PASS or FAIL.
+javac -d out src\model\*.java test\AllTests.java
+java -ea -cp out AllTests
